@@ -3,17 +3,17 @@
   @import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap');
 
   :root{
-    --cream:#F7F1E4;
-    --cream-2:#EFE6D2;
-    --ink:#2A241C;
-    --ink-soft:#5B5347;
-    --terracotta:#B75B34;
-    --terracotta-deep:#9A4826;
-    --azulejo:#28586E;
-    --azulejo-soft:#3E7690;
-    --gold:#C79A3E;
-    --line:#E0D5BD;
-    --card:#FFFDF8;
+    --cream:#FAF7F1;
+    --cream-2:#EDE6D8;
+    --ink:#1B2A33;
+    --ink-soft:#55636B;
+    --terracotta:#14586E;
+    --terracotta-deep:#0E4256;
+    --azulejo:#12303F;
+    --azulejo-soft:#17708C;
+    --gold:#17708C;
+    --line:#D8CBB2;
+    --card:#FFFFFF;
     --surface:var(--cream);
     --text:var(--ink);
     --text-soft:var(--ink-soft);
@@ -24,24 +24,24 @@
 
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
-      --surface:#211D18;
-      --cream-2:#2B251E;
-      --text:#F3EBDA;
-      --text-soft:#C9BCA3;
-      --ink:#F3EBDA;
-      --card:#2A241D;
-      --line:#3D362B;
+      --surface:#101D25;
+      --cream-2:#1E303C;
+      --text:#F3EFE6;
+      --text-soft:#B9A888;
+      --ink:#F3EFE6;
+      --card:#1B2A33;
+      --line:#2C4250;
       --shadow: 0 24px 48px -24px rgba(0,0,0,0.6);
     }
   }
   :root[data-theme="dark"]{
-    --surface:#211D18;
-    --cream-2:#2B251E;
-    --text:#F3EBDA;
-    --text-soft:#C9BCA3;
-    --ink:#F3EBDA;
-    --card:#2A241D;
-    --line:#3D362B;
+    --surface:#101D25;
+    --cream-2:#1E303C;
+    --text:#F3EFE6;
+    --text-soft:#B9A888;
+    --ink:#F3EFE6;
+    --card:#1B2A33;
+    --line:#2C4250;
     --shadow: 0 24px 48px -24px rgba(0,0,0,0.6);
   }
 
@@ -69,8 +69,8 @@
   .ph-4{background:linear-gradient(135deg, var(--azulejo-soft) 0%, var(--terracotta) 100%);}
   .ph-5{background:linear-gradient(135deg, var(--terracotta-deep) 0%, var(--azulejo) 100%);}
   .ph-6{background:linear-gradient(135deg, var(--gold) 0%, var(--azulejo-soft) 100%);}
-  .ph-label{position:relative; z-index:1; margin:16px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:#FCF4E8; background:rgba(20,17,12,.32); padding:6px 10px; border-radius:2px;}
-  .host-ph{width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, var(--azulejo) 0%, var(--azulejo-soft) 100%); color:#F7F1E4; font-family:'Fraunces',serif; font-size:34px; font-weight:600;}
+  .ph-label{position:relative; z-index:1; margin:16px; font-family:'JetBrains Mono',monospace; font-size:11px; letter-spacing:.08em; text-transform:uppercase; color:#FFFFFF; background:rgba(20,17,12,.32); padding:6px 10px; border-radius:2px;}
+  .host-ph{width:100%; height:100%; display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, var(--azulejo) 0%, var(--azulejo-soft) 100%); color:#FAF7F1; font-family:'Fraunces',serif; font-size:34px; font-weight:600;}
   h1,h2,h3{font-family:'Fraunces', Georgia, serif; text-wrap:balance; margin:0; font-weight:600; color:var(--text);}
   a{color:inherit;}
   .num{font-family:'JetBrains Mono', ui-monospace, monospace;}
@@ -103,7 +103,7 @@
     font-family:'Work Sans', sans-serif;
   }
   .btn:hover{transform:translateY(-1px);}
-  .btn-primary{background:var(--terracotta); color:#FCF4E8;}
+  .btn-primary{background:var(--terracotta); color:#FFFFFF;}
   .btn-primary:hover{background:var(--terracotta-deep);}
   .btn-outline{border-color:var(--line); color:var(--text); background:transparent;}
   .btn-outline:hover{border-color:var(--accent-2);}
@@ -173,7 +173,7 @@
   .gal .g2{grid-column:span 2;}
   @media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr); grid-auto-rows:130px;} .gal .g1{grid-column:span 2; grid-row:span 2;} .gal .g2{grid-column:span 2;}}
 
-  .roomlabel{position:absolute; left:10px; bottom:10px; background:rgba(20,17,12,.62); color:#FCF4E8; font-size:11px; letter-spacing:.06em; text-transform:uppercase; padding:5px 9px; border-radius:2px; font-family:'JetBrains Mono',monospace;}
+  .roomlabel{position:absolute; left:10px; bottom:10px; background:rgba(20,17,12,.62); color:#FFFFFF; font-size:11px; letter-spacing:.06em; text-transform:uppercase; padding:5px 9px; border-radius:2px; font-family:'JetBrains Mono',monospace;}
 
   /* amenities */
   .amen-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line); border-radius:6px; overflow:hidden;}
@@ -214,19 +214,19 @@
   .rule p{font-size:14px; color:var(--text-soft); line-height:1.5; margin:0;}
 
   /* booking */
-  .book-panel{background:var(--ink); color:#F3EBDA; border-radius:8px; padding:52px; display:grid; grid-template-columns:1fr 1fr; gap:48px;}
+  .book-panel{background:var(--ink); color:#F3EFE6; border-radius:8px; padding:52px; display:grid; grid-template-columns:1fr 1fr; gap:48px;}
   @media(max-width:860px){.book-panel{grid-template-columns:1fr; padding:32px;}}
-  .book-panel h2{color:#FCF4E8;}
-  .book-panel p{color:#CBBFA6; font-size:15.5px; line-height:1.6; margin-top:12px;}
+  .book-panel h2{color:#FFFFFF;}
+  .book-panel p{color:#C4B498; font-size:15.5px; line-height:1.6; margin-top:12px;}
   .book-panel .btn-primary{margin-top:22px;}
   .book-links{display:flex; flex-direction:column; gap:10px; margin-top:18px;}
-  .book-links a{color:#F0E4CC; font-size:14px; text-decoration:underline; text-underline-offset:3px; opacity:.9;}
+  .book-links a{color:#E9E1D0; font-size:14px; text-decoration:underline; text-underline-offset:3px; opacity:.9;}
 
   form.enquiry{display:grid; gap:12px;}
   form.enquiry .row2{display:grid; grid-template-columns:1fr 1fr; gap:12px;}
-  form.enquiry label{font-size:12px; letter-spacing:.05em; text-transform:uppercase; color:#B7A98C; font-family:'JetBrains Mono',monospace;}
+  form.enquiry label{font-size:12px; letter-spacing:.05em; text-transform:uppercase; color:#9C8C6C; font-family:'JetBrains Mono',monospace;}
   form.enquiry input, form.enquiry textarea{
-    width:100%; background:#2E2820; border:1px solid #46402F; color:#F3EBDA;
+    width:100%; background:#20313D; border:1px solid #33485A; color:#F3EFE6;
     border-radius:3px; padding:11px 12px; font-size:14.5px; font-family:'Work Sans';
   }
   form.enquiry input:focus, form.enquiry textarea:focus{outline:1.5px solid var(--terracotta); border-color:var(--terracotta);}
@@ -234,7 +234,7 @@
   .field{display:grid; gap:6px;}
   .form-msg{font-size:13.5px; margin-top:8px; min-height:18px;}
   .form-msg.ok{color:#9AC49B;}
-  .form-msg.err{color:#E39A82;}
+  .form-msg.err{color:#C6A15B;}
 
   footer{border-top:1px solid var(--line); padding:36px 0; margin-top:20px;}
   .foot-row{display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px; font-size:13px; color:var(--text-soft);}
@@ -261,20 +261,20 @@
   .testi-head{display:flex; align-items:center; gap:12px;}
   .testi-avatar{width:46px; height:46px; border-radius:50%; overflow:hidden; flex:none; border:2px solid var(--cream-2);}
   .testi-avatar img{width:100%; height:100%; object-fit:cover; display:block;}
-  .testi-avatar.ph-init{display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, var(--azulejo) 0%, var(--azulejo-soft) 100%); color:#F7F1E4; font-family:'Fraunces',serif; font-weight:600; font-size:17px;}
+  .testi-avatar.ph-init{display:flex; align-items:center; justify-content:center; background:linear-gradient(135deg, var(--azulejo) 0%, var(--azulejo-soft) 100%); color:#FAF7F1; font-family:'Fraunces',serif; font-weight:600; font-size:17px;}
   .testi-who{display:flex; flex-direction:column; gap:2px;}
   .testi-name{font-size:14px; font-weight:600; color:var(--text);}
   .testi-stay{font-size:11.5px; color:var(--text-soft); font-family:'JetBrains Mono',monospace;}
   .testi-stars{color:var(--gold); font-size:13px; letter-spacing:2px;}
   .testi-quote{font-size:14.5px; line-height:1.55; color:var(--text-soft);}
 
-  ::selection{background:var(--gold); color:#2A241C;}
+  ::selection{background:var(--gold); color:#1B2A33;}
 </style>
 
 <header class="nav">
   <div class="navrow">
     <div class="brand">
-      <svg class="brand-mark" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="4" fill="#B75B34"/><path d="M6 20V11L14 6L22 11V20H16V15H12V20H6Z" fill="#F7F1E4"/></svg>
+      <svg class="brand-mark" viewBox="0 0 28 28" fill="none"><rect width="28" height="28" rx="4" fill="#14586E"/><path d="M6 20V11L14 6L22 11V20H16V15H12V20H6Z" fill="#FAF7F1"/></svg>
       Casa Europa
     </div>
     <nav class="links">
@@ -411,7 +411,7 @@
       <div class="amen-cat">
         <h4>Pool &amp; outdoor</h4>
         <ul>
-          <li>Rooftop pool, 21m&sup2;, under 3ft deep</li>
+          <li>Rooftop pool, 21m&sup2;, under 3ft deep &mdash; open 24 hours</li>
           <li>Sunbeds &amp; alfresco dining</li>
           <li>Indoor and outdoor lounge areas</li>
           <li>Bar and music system</li>
@@ -425,7 +425,7 @@
           <li>Microwave, kettle, toaster</li>
           <li>RO water purifier</li>
           <li>Breakfast on request &mdash; &#8377;150/person, 8:30&ndash;11:00am</li>
-          <li>In‑house catering &amp; chef service (extra charge)</li>
+          <li>Our chef Amit can cook breakfast and meals for your group (extra charge) &mdash; message us before arrival to plan</li>
         </ul>
       </div>
       <div class="amen-cat">
@@ -441,7 +441,8 @@
       <div class="amen-cat">
         <h4>Services</h4>
         <ul>
-          <li>Self check‑in via keypad</li>
+          <li>Personalised door access code &mdash; arrive independently, any time from 2pm</li>
+          <li>Housekeeping team on hand throughout your stay</li>
           <li>Laundry service</li>
           <li>Airport pickups (extra charge)</li>
           <li>Car / bike hire (extra charge)</li>
@@ -459,7 +460,10 @@
       <div class="amen-cat">
         <h4>House rules snapshot</h4>
         <ul>
-          <li>Smoking outdoors only</li>
+          <li>Check-in from 2:00pm (flexible &mdash; just ask) &middot; check-out by 11:00am</li>
+          <li>ID documents required for all guests, as per local police regulations</li>
+          <li>No smoking indoors &mdash; designated smoking areas at the front and by the pool</li>
+          <li>Refundable security deposit &#8377;7,500</li>
           <li>Pool parties end by 11pm</li>
           <li>Please keep noise down after 11pm</li>
         </ul>
@@ -474,8 +478,10 @@
       <span class="eyebrow">Location</span>
       <h2 style="margin-top:10px;">Calangute, on foot</h2>
       <div style="margin-top:24px;">
-        <div class="distpill"><span class="num">2′</span><span>walk to Calangute beach</span></div>
-        <div class="distpill"><span class="num">5′</span><span>walk to Baga beach</span></div>
+        <div class="distpill"><span class="num">386m</span><span>to Calangute beach &mdash; about a 2-minute walk</span></div>
+        <div class="distpill"><span class="num">1.4km</span><span>to Baga beach &amp; Tito&rsquo;s Lane nightlife</span></div>
+        <div class="distpill"><span class="num">3.3km</span><span>to Candolim beach, a more relaxed stretch</span></div>
+        <div class="distpill"><span class="num">1.5km</span><span>to Newton&rsquo;s Supermarket for essentials</span></div>
       </div>
       <div class="map-embed" style="margin-top:26px;">
         <iframe src="https://www.google.com/maps?q=Casa+Europa,+Calangute,+Goa,+India&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen title="Casa Europa location map"></iframe>
@@ -489,7 +495,15 @@
       </div>
       <div class="loc-cat">
         <h4>Eating out</h4>
-        <p>Fish &amp; chips shacks, Italian, French, South Indian, North Indian and Goan kitchens, all within easy reach.</p>
+        <p>Fish &amp; chips shacks, Italian, French, South Indian, North Indian and Goan kitchens, all within easy reach. Local favourites include Souza Lobo on Calangute beach, Navtara (vegetarian) on the Calangute&ndash;Baga road, and The Fisherman&rsquo;s Wharf.</p>
+      </div>
+      <div class="loc-cat">
+        <h4>Exploring North Goa</h4>
+        <p>Fort Aguada, Anjuna, Vagator, Panaji&rsquo;s Latin Quarter and the churches of Old Goa are all an easy drive &mdash; and Mapusa&rsquo;s Friday Market is worth the trip for spices and local produce.</p>
+      </div>
+      <div class="loc-cat">
+        <h4>Finding us</h4>
+        <p>Casa Europa, Ocean Villa Mist 2, B-7, Charlston Road, Umtav Vado, Calangute, Goa 403516 &mdash; between Calangute and Baga beaches. <a href="https://www.google.com/maps/place/CASA+EUROPA/@15.5471191,73.7572772,21z/data=!4m6!3m5!1s0x3bbfc1fd56a9ef05:0x2af84bed44e41ad!8m2!3d15.5471349!4d73.7572831!16s%2Fg%2F11b722tcc0" target="_blank" rel="noopener">Open in Google Maps &rarr;</a></p>
       </div>
       <div class="loc-cat">
         <h4>After dark</h4>
@@ -765,7 +779,7 @@
       <div>
         <span class="eyebrow" style="color:var(--gold);">Availability &amp; booking</span>
         <h2 style="margin-top:10px;">Two ways to book Casa Europa</h2>
-        <p>Check live availability and get an instant quote below, then book direct with a 50% UPI deposit &mdash; or book through Airbnb if you prefer. Questions first? Send an enquiry and Inderpal will reply directly.</p>
+        <p>Check live availability and get an instant quote below, then book direct with a 50% UPI deposit &mdash; the balance is due one week before arrival, plus a refundable security deposit of &#8377;7,500. Check-in is from 2:00pm (flexible &mdash; just ask) and check-out by 11:00am. Prefer Airbnb? You can book there instead. Questions first? Send an enquiry and Inderpal will reply directly.</p>
         <a class="btn btn-primary" href="https://www.airbnb.co.uk/rooms/47109310" target="_blank" rel="noopener">Check dates on Airbnb &rarr;</a>
         <div class="book-links">
           <a href="https://www.airbnb.co.uk/rooms/47109310" target="_blank" rel="noopener">airbnb.co.uk/rooms/47109310</a>
